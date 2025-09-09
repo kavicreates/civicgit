@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry excluding="com/example/civic/controller/|com/example/civic/repository/|com/example/civic/Model/" kind="src" path="backend/src/main/java"/>
+	<classpathentry kind="src" path="backend/src/main/java/com/example/civic/controller"/>
+	<classpathentry kind="src" path="backend/src/main/java/com/example/civic/Model"/>
+	<classpathentry kind="src" path="backend/src/main/java/com/example/civic/repository"/>
+	<classpathentry kind="src" path="backend/src/test/java"/>
+	<classpathentry kind="src" path="civic_issue_app/android/app/src/main/java"/>
+	<classpathentry kind="lib" path="civic_issue_app/android/gradle/wrapper/gradle-wrapper.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/processDebugResources/R.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/AssetManifest.bin.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/AssetManifest.json.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/assets/default_user.jpg.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/FontManifest.json.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/fonts/MaterialIcons-Regular.otf.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/isolate_snapshot_data.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/kernel_blob.bin.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/NativeAssetsManifest.json.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/NOTICES.Z.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/shaders/ink_sparkle.frag.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/flutter_assets/vm_snapshot_data.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/flutter/debug/libs.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/merged_java_res/debug/mergeDebugJavaResource/base.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/project_dex_archive/debug/dexBuilderDebug/out/52d1c31c0c0e5b6d3e28fb670b713038e9ca4ad85495d0605aec828cfb0bfbcc_0.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/app/intermediates/project_dex_archive/debug/dexBuilderDebug/out/52d1c31c0c0e5b6d3e28fb670b713038e9ca4ad85495d0605aec828cfb0bfbcc_1.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/flutter_plugin_android_lifecycle/intermediates/aar_main_jar/debug/syncDebugLibJars/classes.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/flutter_plugin_android_lifecycle/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/flutter_plugin_android_lifecycle/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/flutter_plugin_android_lifecycle/intermediates/merged_java_res/debug/mergeDebugJavaResource/feature-flutter_plugin_android_lifecycle.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/image_picker_android/intermediates/aar_main_jar/debug/syncDebugLibJars/classes.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/image_picker_android/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/image_picker_android/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar"/>
+	<classpathentry kind="lib" path="civic_issue_app/build/image_picker_android/intermediates/merged_java_res/debug/mergeDebugJavaResource/feature-image_picker_android.jar"/>
+	<classpathentry kind="output" path="civic_issue_app/build/app/intermediates/javac/debug/compileDebugJavaWithJavac/classes"/>
+</classpath>
